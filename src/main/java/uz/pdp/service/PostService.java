@@ -1,6 +1,6 @@
 package uz.pdp.service;
 
-import uz.pdp.entity.Post;
+import uz.pdp.model.Post;
 import uz.pdp.repository.PostRepository;
 import uz.pdp.session.Session;
 

@@ -1,6 +1,6 @@
 package uz.pdp;
 
-import uz.pdp.entity.Post;
+import uz.pdp.model.Post;
 import uz.pdp.repository.FollowRepository;
 import uz.pdp.repository.PostRepository;
 import uz.pdp.repository.UserRepository;

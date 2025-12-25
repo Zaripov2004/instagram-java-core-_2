@@ -1,6 +1,6 @@
 package uz.pdp.session;
 
-import uz.pdp.entity.User;
+import uz.pdp.model.User;
 
 public class Session {
 

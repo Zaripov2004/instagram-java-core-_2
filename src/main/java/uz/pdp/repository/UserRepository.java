@@ -1,6 +1,6 @@
 package uz.pdp.repository;
 
-import uz.pdp.entity.User;
+import uz.pdp.model.User;
 
 import java.util.*;
 

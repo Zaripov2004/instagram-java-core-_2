@@ -1,6 +1,6 @@
 package uz.pdp.service;
 
-import uz.pdp.entity.User;
+import uz.pdp.model.User;
 import uz.pdp.repository.FollowRepository;
 import uz.pdp.repository.UserRepository;
 import uz.pdp.session.Session;

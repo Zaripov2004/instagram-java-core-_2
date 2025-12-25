@@ -3,7 +3,7 @@ package uz.pdp.service;
 import uz.pdp.customexception.AuthException;
 import uz.pdp.customexception.InvalidInputException;
 import uz.pdp.customexception.UserAlreadyExistsException;
-import uz.pdp.entity.User;
+import uz.pdp.model.User;
 import uz.pdp.repository.UserRepository;
 import uz.pdp.session.Session;
 

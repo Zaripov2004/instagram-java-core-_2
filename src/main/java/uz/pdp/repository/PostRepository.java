@@ -1,6 +1,6 @@
 package uz.pdp.repository;
 
-import uz.pdp.entity.Post;
+import uz.pdp.model.Post;
 
 import java.util.*;
 

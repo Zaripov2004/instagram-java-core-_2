@@ -1,4 +1,4 @@
-package uz.pdp.entity;
+package uz.pdp.model;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
